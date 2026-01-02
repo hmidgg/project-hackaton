@@ -1,0 +1,42 @@
+═══════════════════════════════════════════════════════════════
+   GUIDE DE DÉMARRAGE RAPIDE - MIND BALANCE CHATBOT
+═══════════════════════════════════════════════════════════════
+
+📌 ÉTAPES SIMPLES :
+
+1️⃣  OUVREZ UN TERMINAL dans le dossier Hackathon
+    (Clic droit → "Ouvrir dans le terminal" ou "PowerShell")
+
+2️⃣  INSTALLEZ LES DÉPENDANCES :
+    Tapez : pip install -r requirements.txt
+    (Attendez la fin de l'installation)
+
+3️⃣  DÉMARREZ LE SERVEUR :
+    Tapez : python app.py
+    (Gardez ce terminal ouvert !)
+
+4️⃣  OUVREZ VOTRE SITE WEB :
+    Double-cliquez sur le fichier "Hackathon.html"
+    (S'ouvre dans votre navigateur)
+
+5️⃣  TESTEZ LE CHAT :
+    - Cliquez sur le bouton chat 💬 (en bas à droite)
+    - Tapez un message
+    - Le chatbot répond avec Google Gemini !
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANT :
+- Ne fermez PAS le terminal où tourne "python app.py"
+- Le serveur doit rester ouvert pour que le chat fonctionne
+
+✅  VÉRIFICATION :
+Si vous voyez dans le terminal :
+   "✅ Chatbot LangChain initialisé avec succès!"
+   "🌐 Serveur démarré sur http://localhost:5000"
+→ Tout fonctionne correctement !
+
+═══════════════════════════════════════════════════════════════
+
+🆘  BESOIN D'AIDE ?
+Consultez le fichier : COMMENT_TESTER.md
